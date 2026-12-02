@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>팀용 주소가 바뀌었습니다</title>
+<script>
+  // 옛 팀용 주소(soomin007.github.io/tori-prototype/...)로 들어오면 같은 경로와 주소 뒤의 값(?room=5 등)을 붙여 새 주소로 넘긴다.
+  (function () {
+    var NEW = 'https://tory-story.github.io/tori-prototype/';
+    var rest = location.pathname.replace(/^\/tori-prototype\/?/, '');
+    location.replace(NEW + rest + location.search + location.hash);
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://tory-story.github.io/tori-prototype/"></noscript>
+<style>
+  body { margin: 0; padding-top: 32px; padding-bottom: 32px; padding-left: 20px; padding-right: 20px; font: 16px/1.6 system-ui, sans-serif; }
+  a { word-break: break-all; }
+</style>
+</head>
+<body>
+<p>팀용 주소가 바뀌었습니다.</p>
+<p><a href="https://tory-story.github.io/tori-prototype/">https://tory-story.github.io/tori-prototype/</a></p>
+</body>
+</html>
